@@ -1,14 +1,17 @@
 /*
-Theme Name: TTC
-Theme URI: https://ttc.moghadam.pro/wp-content/theme/ttc/preview
+Theme Name: TTC — The Teachers Club
+Theme URI: https://github.com/moghadam-pro/ttc-wordpress-theme
 Author: Sayid Moghadam
 Author URI: https://moghadam.pro
-Description: Built on a solidly designed foundation, 
-Requires at least: 5.9
-Tested up to: 6.0
-Requires PHP: 5.6
-Version: 1.0
-License: General Public License 
+Description: Custom bilingual (English / Persian) theme for The Teachers Club, an English education hub. Courses, teachers, learning hub and an educational shop. Works with WooCommerce, Rank Math, Site Kit and FormLook, but depends on none of them.
+Requires at least: 6.5
+Tested up to: 6.9
+Requires PHP: 8.0
+Version: 2.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: ttc
-Tags: flat, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support
+Tags: education, rtl-language-support, translation-ready, custom-logo, custom-menu, featured-images, e-commerce, block-patterns
 */
+
+/* Styles live in assets/css/main.css */
