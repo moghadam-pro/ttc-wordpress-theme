@@ -10,7 +10,7 @@ docker compose up -d
 docker compose down          # توقف (داده‌ها در volume می‌مانند)
 docker compose down -v       # پاک‌کردن کامل
 ```
-پوشه ریشه ریپو در `wp-content/themes/ttc` مونت می‌شود؛ هر تغییری بلافاصله دیده می‌شود.
+پوشه `ttc/` ریپو (خود قالب) در `wp-content/themes/ttc` مونت می‌شود؛ هر تغییری بلافاصله دیده می‌شود.
 
 ## WP-CLI
 ```bash

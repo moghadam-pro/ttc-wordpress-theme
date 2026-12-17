@@ -24,7 +24,7 @@
 docker compose up -d        # وردپرس محلی روی http://localhost:8080
 ```
 
-قالب به‌صورت خودکار در `wp-content/themes/ttc` مونت می‌شود. جزئیات در [DEVELOPMENT.md](docs/DEVELOPMENT.md).
+کد قالب در پوشه [`ttc/`](ttc/) است و به‌صورت خودکار در `wp-content/themes/ttc` مونت می‌شود. جزئیات در [DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## مجوز
 
