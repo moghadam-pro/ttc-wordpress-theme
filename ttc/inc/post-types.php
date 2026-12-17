@@ -7,9 +7,8 @@
 
 defined( 'ABSPATH' ) || exit;
 
-add_action(
-	'init',
-	function () {
+/** Register courses, teachers and taxonomies. */
+function ttc_register_content_types() {
 		register_post_type(
 			'ttc_course',
 			array(
@@ -86,8 +85,8 @@ add_action(
 			register_term_meta( $tax, 'ttc_name_fa', array( 'type' => 'string', 'single' => true, 'show_in_rest' => true, 'sanitize_callback' => 'sanitize_text_field' ) );
 		}
 		register_term_meta( 'ttc_level', 'ttc_sections', array( 'type' => 'string', 'single' => true, 'show_in_rest' => true, 'sanitize_callback' => 'sanitize_text_field' ) );
-	}
-);
+}
+add_action( 'init', 'ttc_register_content_types' );
 
 /**
  * Default levels and tip types (from the approved content).
@@ -170,7 +169,9 @@ add_action(
 	'after_switch_theme',
 	function () {
 		// Post types must be registered before flushing.
-		do_action( 'init' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals
+		if ( ! post_type_exists( 'ttc_course' ) ) {
+			ttc_register_content_types();
+		}
 		ttc_seed_terms();
 		flush_rewrite_rules();
 	}

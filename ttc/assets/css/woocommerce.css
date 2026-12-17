@@ -1,0 +1,27 @@
+/* WooCommerce styling on top of WooCommerce's own CSS. */
+.shop-main .woocommerce-products-header__title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; }
+.woocommerce ul.products { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ttc-gap); margin: 0; }
+.woocommerce ul.products::before, .woocommerce ul.products::after { display: none !important; }
+.woocommerce ul.products li.product { width: auto !important; margin: 0 !important; float: none !important; background: #fff; border-radius: var(--ttc-radius); box-shadow: var(--ttc-shadow); overflow: hidden; padding-block-end: 16px; text-align: start; }
+.woocommerce ul.products li.product a img { margin: 0 0 12px; aspect-ratio: 1; object-fit: cover; }
+.woocommerce ul.products li.product .woocommerce-loop-product__title { padding-inline: 16px; font-size: 1.1rem; font-weight: 800; }
+.woocommerce ul.products li.product .price { padding-inline: 16px; color: var(--ttc-ink); font-weight: 800; }
+.woocommerce ul.products li.product .button { margin-inline: 16px; }
+@media (max-width: 900px) { .woocommerce ul.products { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .woocommerce ul.products { grid-template-columns: 1fr; } }
+
+.woocommerce a.button, .woocommerce button.button, .woocommerce input.button, .woocommerce #respond input#submit,
+.woocommerce a.button.alt, .woocommerce button.button.alt, .woocommerce input.button.alt {
+	background: var(--ttc-mustard); color: var(--ttc-ink); border-radius: 999px; font-family: inherit; font-weight: 700; padding: .8em 1.5em;
+}
+.woocommerce a.button:hover, .woocommerce button.button:hover, .woocommerce a.button.alt:hover, .woocommerce button.button.alt:hover { background: var(--ttc-mustard-600); color: var(--ttc-ink); }
+.woocommerce span.onsale { background: var(--ttc-coral); border-radius: 999px; min-height: 0; min-width: 0; padding: 4px 12px; line-height: 1.4; }
+.woocommerce div.product .product_title { font-weight: 900; }
+.woocommerce div.product p.price, .woocommerce div.product span.price { color: var(--ttc-ink); font-weight: 800; }
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active { border-block-end-color: var(--ttc-mustard); }
+.woocommerce-message, .woocommerce-info { border-top-color: var(--ttc-mustard); }
+.woocommerce-message::before, .woocommerce-info::before { color: var(--ttc-mustard-600); }
+.woocommerce form .form-row input.input-text, .woocommerce form .form-row textarea, .woocommerce form .form-row select { border: 2px solid var(--ttc-line); border-radius: 10px; padding: 10px 12px; font-family: inherit; }
+.woocommerce-cart table.cart img { width: 64px; border-radius: 8px; }
+.woocommerce-page .entry-content .woocommerce { font-size: 1rem; }
+[dir="rtl"] .woocommerce ul.products li.product { text-align: right; }

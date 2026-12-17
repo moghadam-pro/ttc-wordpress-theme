@@ -1,0 +1,5 @@
+@import url("fonts.css");
+body { font-family: "Figtree", "Estedad", system-ui, sans-serif; color: #1E1E1E; line-height: 1.7; }
+h1, h2, h3, h4 { font-weight: 800; }
+blockquote { border-inline-start: 5px solid #E6BE1F; background: #FDF8E6; padding: 16px 20px; margin-inline: 0; }
+a { color: #1E1E1E; text-decoration-color: #E6BE1F; }

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" role="img" aria-label="">
+  <rect width="600" height="500" rx="28" fill="#1F6F78"/>
+  <circle cx="480" cy="90" r="120" fill="#2A8590"/>
+  <circle cx="90" cy="440" r="90" fill="#185A62"/>
+  <!-- board -->
+  <rect x="70" y="70" width="300" height="190" rx="14" fill="#FFFFFF"/>
+  <text x="96" y="130" font-family="Figtree, Arial, sans-serif" font-size="34" font-weight="800" fill="#1E1E1E">Hello!</text>
+  <text x="96" y="172" font-family="Figtree, Arial, sans-serif" font-size="22" font-weight="600" fill="#626161">Learn · Teach · Grow</text>
+  <rect x="96" y="196" width="140" height="10" rx="5" fill="#E6BE1F"/>
+  <rect x="96" y="216" width="200" height="10" rx="5" fill="#E8E6E0"/>
+  <!-- books -->
+  <g transform="translate(70 360)">
+    <rect width="230" height="34" rx="6" fill="#E6BE1F"/>
+    <rect x="14" y="-34" width="200" height="34" rx="6" fill="#E2654A"/>
+    <rect x="-6" y="-68" width="210" height="34" rx="6" fill="#FFFFFF"/>
+    <rect x="8" y="-60" width="80" height="6" rx="3" fill="#1F6F78"/>
+  </g>
+  <!-- person -->
+  <g transform="translate(400 200)">
+    <circle cx="60" cy="40" r="44" fill="#F2C9A6"/>
+    <path d="M14 34c0-34 26-52 52-50 30 2 46 26 40 54-8-18-22-26-40-26-20 0-38 8-52 22z" fill="#3A2A22"/>
+    <path d="M-10 290c0-110 30-180 70-180s70 70 70 180z" fill="#E6BE1F"/>
+    <rect x="18" y="150" width="70" height="90" rx="8" fill="#1E1E1E"/>
+    <rect x="26" y="160" width="54" height="8" rx="4" fill="#E6BE1F"/>
+  </g>
+  <!-- speech -->
+  <g transform="translate(320 300)">
+    <rect width="96" height="56" rx="16" fill="#FFFFFF"/>
+    <path d="M70 56l14 18 4-18z" fill="#FFFFFF"/>
+    <text x="48" y="36" text-anchor="middle" font-family="Figtree, Arial, sans-serif" font-size="22" font-weight="800" fill="#1F6F78">ABC</text>
+  </g>
+</svg>

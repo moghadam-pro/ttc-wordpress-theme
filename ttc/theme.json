@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": { "contentSize": "760px", "wideSize": "1200px" },
+		"color": {
+			"defaultPalette": false,
+			"palette": [
+				{ "slug": "mustard", "color": "#E6BE1F", "name": "Mustard" },
+				{ "slug": "mustard-light", "color": "#FDF8E6", "name": "Mustard light" },
+				{ "slug": "graphite", "color": "#626161", "name": "Graphite" },
+				{ "slug": "ink", "color": "#1E1E1E", "name": "Ink" },
+				{ "slug": "teal", "color": "#1F6F78", "name": "Teal" },
+				{ "slug": "surface", "color": "#F7F7F5", "name": "Surface" },
+				{ "slug": "white", "color": "#FFFFFF", "name": "White" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fontSizes": [
+				{ "slug": "small", "size": "0.9rem", "name": "Small" },
+				{ "slug": "medium", "size": "1.08rem", "name": "Medium" },
+				{ "slug": "large", "size": "1.5rem", "name": "Large" },
+				{ "slug": "x-large", "size": "clamp(1.8rem, 4vw, 2.6rem)", "name": "Extra large" }
+			]
+		},
+		"spacing": { "units": [ "px", "rem", "%", "vw" ] }
+	},
+	"styles": {
+		"color": { "text": "#1E1E1E", "background": "#FFFFFF" },
+		"elements": {
+			"button": {
+				"color": { "background": "#E6BE1F", "text": "#1E1E1E" },
+				"border": { "radius": "999px" },
+				"typography": { "fontWeight": "700" }
+			},
+			"link": { "color": { "text": "#1E1E1E" } }
+		}
+	}
+}

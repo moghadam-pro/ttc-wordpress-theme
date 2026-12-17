@@ -26,6 +26,10 @@ $ttc_includes = array(
 	'inc/schema.php',
 	'inc/setup-wizard.php',
 	'inc/compat/woocommerce.php',
+	'inc/compat/formlook.php',
+	'inc/compat/rank-math.php',
+	'inc/settings-page.php',
+	'inc/demo-content.php',
 );
 
 foreach ( $ttc_includes as $ttc_file ) {

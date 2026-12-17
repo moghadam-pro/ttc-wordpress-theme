@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" role="img" aria-label="">
+  <rect width="560" height="380" rx="24" fill="#F7F7F5"/>
+  <rect x="0" y="300" width="560" height="80" fill="#E8E6E0"/>
+  <rect x="150" y="60" width="260" height="150" rx="10" fill="#FFFFFF" stroke="#E8E6E0" stroke-width="4"/>
+  <text x="280" y="140" text-anchor="middle" font-family="Figtree, Arial, sans-serif" font-size="64" font-weight="900" fill="#1F6F78">TTC</text>
+  <text x="280" y="180" text-anchor="middle" font-family="Figtree, Arial, sans-serif" font-size="20" font-weight="600" fill="#626161">The Teachers Club</text>
+  <path d="M332 84c30-26 64-30 80-24" stroke="#E6BE1F" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <rect x="120" y="250" width="320" height="16" rx="8" fill="#8A6B4A"/>
+  <rect x="140" y="266" width="12" height="60" fill="#6B5238"/><rect x="408" y="266" width="12" height="60" fill="#6B5238"/>
+  <rect x="190" y="222" width="70" height="28" rx="4" fill="#1E1E1E"/><rect x="300" y="222" width="70" height="28" rx="4" fill="#1E1E1E"/>
+  <g transform="translate(470 200)"><rect x="-14" y="60" width="28" height="40" rx="4" fill="#E2654A"/><path d="M0 60c-30-20-30-60 0-80 30 20 30 60 0 80z" fill="#25A45A"/></g>
+  <g transform="translate(70 210)"><rect x="-14" y="50" width="28" height="40" rx="4" fill="#E6BE1F"/><path d="M0 50c-24-16-24-48 0-64 24 16 24 48 0 64z" fill="#1F6F78"/></g>
+</svg>
