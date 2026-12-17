@@ -7,3 +7,8 @@
 ehthumbs.db
 [Dd]esktop.ini
 $RECYCLE.BIN/
+
+# Build & dev
+dist/
+node_modules/
+vendor/
