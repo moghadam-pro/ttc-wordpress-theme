@@ -14,8 +14,8 @@ docker compose down -v       # پاک‌کردن کامل
 
 ## WP-CLI
 ```bash
-docker compose run --rm cli wp theme activate ttc
-docker compose run --rm cli wp language core install fa_IR --activate
+docker compose --profile tools run --rm cli wp theme activate ttc
+docker compose --profile tools run --rm cli wp language core install fa_IR --activate
 ```
 
 ## استانداردها
