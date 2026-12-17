@@ -2,21 +2,21 @@
 
 | صفحه | فایل | بخش‌ها |
 |---|---|---|
-| خانه | `front-page.php` | هیرو (عنوان، توضیح، دکمه، تصویر مدرس) · معرفی کوتاه · دوره‌های ویژه · چرا من / ویژگی‌ها · نظرات هنرجوها · آخرین مقالات · دعوت به اقدام (CTA) |
-| لیست دوره‌ها | `archive-ttc_course.php` | عنوان · فیلتر سطح/موضوع · کارت‌های دوره · صفحه‌بندی |
-| صفحه دوره | `single-ttc_course.php` | هدر دوره · مشخصات (مدت، جلسات، سطح، قیمت) · توضیحات · سرفصل‌ها (آکاردئون) · سایدبار ثبت‌نام · دوره‌های مرتبط |
-| مقالات | `home.php` | لیست کارت‌ها · دسته‌ها · صفحه‌بندی |
-| تک مقاله | `single.php` | عنوان، تاریخ شمسی، زمان مطالعه · تصویر · محتوا · اشتراک‌گذاری · نویسنده · نوشته‌های مرتبط · دیدگاه‌ها |
-| درباره من | `page-templates/template-about.php` | معرفی · سوابق/مدارک (تایم‌لاین) · آمار · CTA |
-| تماس | `page-templates/template-contact.php` | راه‌های ارتباطی (از سفارشی‌سازی) · فرم (شورتکد Contact Form 7 / WPForms یا فرم داخلی ساده) · شبکه‌های اجتماعی |
-| سوالات متداول | `page-templates/template-faq.php` | آکاردئون از بلوک‌های details · Schema FAQ |
-| برگه عمومی | `page.php` | عنوان · محتوا |
-| تمام‌عرض | `page-templates/template-full-width.php` | محتوا بدون محدودیت عرض (برای صفحه‌سازی با بلوک) |
-| آرشیو / دسته / برچسب | `archive.php` | عنوان و توضیح آرشیو · کارت‌ها |
-| جستجو | `search.php` | فرم · نتایج تفکیک‌شده (دوره / مقاله) |
-| ۴۰۴ | `404.php` | پیام · جستجو · لینک‌های مهم |
+| Home | `front-page.php` | Hero («Learn English with TTC»، شعار، تصویر، CTA) · Quick Access (۴ کاشی) · Featured Courses (۲ دوره) · Our Teachers (۴ معلم) · Educational Products · Latest Articles |
+| Courses | `archive-ttc_course.php` | «Our Courses» + «Find the right course for your level» · ستون General English (A1–B2) · ستون School English (Grade 7–12) · فیلتر |
+| تک دوره | `single-ttc_course.php` | هدر · سطح/پایه و بخش‌ها · توضیحات · سرفصل‌ها (آکاردئون) · کارت خرید/ثبت‌نام · معلم دوره · دوره‌های مرتبط |
+| گروه دوره / پایه | `taxonomy-*.php` | مثلا همه دوره‌های Grade 10 (جایگزین صفحات `/g10/`) |
+| Find a Teacher | `archive-ttc_teacher.php` | «Join our Teaching Community» · کارت معلم‌ها · CTA پیوستن |
+| تک معلم | `single-ttc_teacher.php` | معرفی کوتاه · تخصص‌ها و مدارک · دوره‌ها · «Contact Me» |
+| Shop | `page-templates/shop-landing.php` + قالب‌های ووکامرس | Print Products (PDF Notes دانلود، Booklets سفارش) · Video Products (آپارات، یوتیوب) |
+| Learning Hub | `page-templates/learning-hub.php` + `home.php` | فیلتر Short Article / Infographic · کارت‌ها · صفحه‌بندی |
+| تک مقاله | `single.php` | عنوان، تاریخ، زمان مطالعه · محتوا · نمایش تمام‌صفحه اینفوگرافیک · مطالب مرتبط |
+| About TTC | `page-templates/about.php` | Who we are · Mission · Vision · Core values · What we offer · Who we serve · Our approach · Contact & collaboration |
+| Contact TTC | `page-templates/contact.php` | «Get in touch with us» · کارت For Teachers (واتس‌اپ) · کارت For Learners (واتس‌اپ) · فرم FormLook (اختیاری) · شبکه‌ها |
+| برگه عمومی | `page.php` / `full-width.php` | |
+| جستجو / ۴۰۴ / آرشیو | `search.php` / `404.php` / `archive.php` | |
 
 ## اجزای مشترک
-- **سربرگ:** لوگو، منوی اصلی، دکمه CTA (مثلا «ثبت‌نام»)، منوی موبایل کشویی، چسبان هنگام اسکرول
-- **پابرگ:** معرفی کوتاه، منوی پابرگ، اطلاعات تماس، شبکه‌های اجتماعی، کپی‌رایت
-- **مسیر راهنما (breadcrumb)** در همه صفحات به‌جز خانه
+- **سربرگ:** لوگو · منو (Home، Courses، Find a Teacher، Shop، Learning Hub، About، Contact) · سوییچ `EN | FA` · آیکن سبد (اگر ووکامرس فعال است) · منوی کشویی موبایل
+- **پابرگ:** نوار ارزش‌ها (Quality Education for All · Professional Collaboration · A Growing Learning Community) · Follow Us (LinkedIn، WhatsApp، Instagram) · «Let's stay connected!» · منوی پابرگ · کپی‌رایت
+- **Breadcrumb:** از Rank Math اگر فعال است، وگرنه داخلی
